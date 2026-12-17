@@ -577,7 +577,7 @@ def draw():
         cv.bezier((sx + 6, sy + 2), (sx + ln * 0.38, sy - 12),
                   (sx + ln * 0.7, sy + 24), (sx + ln - 8, sy + 32), 8,
                   hx("#fff3d4"))
-    speckles(cv, rng, 484, 192, 196, 64, 48, hx("#fffaf0"), 215, 5)
+    speckles(cv, rng, 484, 192, 196, 64, 56, hx("#fffaf0"), 215, 5)
     speckles(cv, rng, 500, 256, 214, 62, 34, hx("#9c5522"), 150, 4)
     cv.bezier((292, 292), (420, 322), (620, 322), (722, 298), 10,
               hx("#9c5522"), 150)
@@ -595,7 +595,7 @@ def draw():
     flour_puff(cv, 740, 566, 0.52, 198)
     speckles(cv, rng, 512, 340, 436, 300, 52, hx("#ffffff"), 165, 3.5)
     for sx, sy, sr in ((196, 180, 26), (838, 150, 30), (882, 430, 22),
-                       (150, 452, 20)):
+                       (150, 452, 20), (512, 96, 18)):
         cv.star(sx, sy, sr, hx("#f2c14e"), 235)
 
     # hands gripping the board's front edge
